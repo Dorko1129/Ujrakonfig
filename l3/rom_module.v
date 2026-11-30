@@ -25,7 +25,7 @@ module rom_module(
 );
 
     reg [7:0] rom [0:7];
-    parameter init_data = 64'h4131423243334D49;
+    parameter init_data = 64'h5942334955464D49;
 
     integer i;
 
